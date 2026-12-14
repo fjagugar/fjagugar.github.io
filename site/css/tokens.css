@@ -1,0 +1,79 @@
+/* Cielo design tokens, generated from the design system's tokens.json.
+   Theme: <html data-theme="light|dark"> */
+
+:root {
+  /* Type */
+  --font-display: "Inter Display", Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-sans: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-full: 999px;
+
+  /* Layout */
+  --width-prose: 68ch;
+  --width-page: 1120px;
+}
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --surface: #f4f6fa;
+  --surface-raised: #ffffff;
+  --surface-sunken: #e9edf3;
+  --ink: #11151c;
+  --ink-muted: #5a6370;
+  --line: #dfe3ea;
+  --line-strong: #858e9c;
+  --sky: #1f5fcc;
+  --sky-strong: #174ea9;
+  --sky-soft: #e2ecfc;
+  --sky-wash: #a9c0e2;
+  --on-sky: #ffffff;
+  --sun: #f7b500;
+  --sun-ink: #8a5a00;
+  --sun-soft: #fff1c7;
+  --on-sun: #11151c;
+  --success: #1e7a4c;
+  --danger: #c4312a;
+  --shadow-sm: 0 1px 0 rgba(17, 21, 28, 0.06);
+  --shadow-md: 0 10px 30px rgba(17, 21, 28, 0.08);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #07090d;
+  --surface-raised: #15181e;
+  --surface-sunken: #0e1015;
+  --ink: #f2f4f8;
+  --ink-muted: #9aa3b1;
+  --line: #23272e;
+  --line-strong: #606977;
+  --sky: #5e9bff;
+  --sky-strong: #86b3ff;
+  --sky-soft: #0f2140;
+  --sky-wash: #26416b;
+  --on-sky: #05101f;
+  --sun: #ffc53d;
+  --sun-ink: #ffcf5c;
+  --sun-soft: #2b2208;
+  --on-sun: #1a1300;
+  --success: #4fd08c;
+  --danger: #ff7a70;
+  --shadow-sm: 0 1px 0 rgba(255, 255, 255, 0.06);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.5);
+}

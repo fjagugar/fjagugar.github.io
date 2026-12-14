@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Javier Aguadero · Senior Backend Engineer</title>
+  <meta name="description" content="Javier Aguadero, senior backend engineer in Seville, Spain. Go, distributed systems and platform engineering.">
+  <meta name="author" content="Javier Aguadero">
+  <link rel="alternate" hreflang="en" href="/">
+  <link rel="alternate" hreflang="es" href="/es/">
+  <link rel="icon" type="image/png" href="/img/favicon.png">
+  <script>
+    (function () {
+      var t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (l === 'es') { location.replace('/es/'); return; }
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/cielo.css">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <header class="ci-header">
+    <div class="ci-container ci-header__inner">
+      <a class="ci-brand" href="/"><span class="ci-brand__dot" aria-hidden="true"></span>Javier Aguadero</a>
+      <div class="site-header__actions">
+        <nav class="ci-nav" aria-label="Main">
+          <a href="/" aria-current="page">About</a>
+        </nav>
+        <a class="lang-switch" href="/es/" hreflang="es" lang="es" title="Ver en español">ES</a>
+        <button class="ci-theme-toggle" type="button" aria-label="Switch light or dark theme">
+          <svg class="ci-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="ci-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="ci-container">
+    <section class="ci-hero">
+      <div class="ci-hero__portrait">
+        <span class="ci-avatar ci-avatar--halo portrait">
+          <img src="/img/portrait-336.jpg" srcset="/img/portrait-336.jpg 1x, /img/portrait-640.jpg 2x" width="168" height="168" alt="Illustrated portrait of Javier Aguadero">
+        </span>
+      </div>
+      <p class="ci-eyebrow">Senior backend engineer</p>
+      <h1 class="ci-display">Systems that stay <span class="ci-mark">correct</span>.</h1>
+      <p class="ci-lead">Go, distributed systems and platform engineering. Eleven years building and running production software at Bitnami, VMware and Broadcom.</p>
+      <div class="ci-row ci-hero__actions">
+        <a class="ci-btn ci-btn--primary" href="https://github.com/fjagugar" rel="me">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          GitHub
+        </a>
+        <a class="ci-btn ci-btn--secondary" href="https://www.linkedin.com/in/javier-aguadero" rel="me">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </section>
+
+    <section class="ci-section section-tight about" aria-labelledby="about-title">
+      <div class="ci-prose">
+        <h2 id="about-title">About me.</h2>
+        <p>I'm a backend engineer based in Seville, Spain, working remotely. I write Go first, Java when the project asks for it, and I've spent more than a decade on the software that builds, tests and ships other software.</p>
+        <p>I care about the parts that keep distributed pipelines honest: clear service boundaries, API and event contracts, retries, idempotency and recovery that still works after a crash. I like taking a project from a proof of concept to something a team can rely on, and writing the design docs that let async teams move together.</p>
+        <p>Lately I've been building AI agent skills that automate real engineering work, like dependency updates across a catalog, and teaching agents to follow a codebase's own patterns.</p>
+      </div>
+    </section>
+
+    <section class="ci-section section-tight" aria-labelledby="experience-title">
+      <div class="ci-section__head">
+        <p class="ci-eyebrow">Experience</p>
+        <h2 class="ci-h2" id="experience-title">Eleven years, one thread.</h2>
+      </div>
+      <div class="timeline">
+        <article class="ci-card role">
+          <div class="role__head">
+            <h3 class="ci-card__title">Senior Software Engineer</h3>
+            <span class="role__when">Dec 2023 – present</span>
+          </div>
+          <p class="role__org">Broadcom (via VMware)</p>
+          <ul>
+            <li>Led the technical direction of Tanzu Platform tiles on Kubernetes, moving it from Bash proof-of-concept scripts to a Go tool that builds, tests and publishes a whole catalog of tiles.</li>
+            <li>Designed the tile publishing logic and built the CI/CD from scratch, plus a Go Open Service Broker.</li>
+            <li>Core contributor to the Bitnami catalog pipeline: Kafka event contracts, crash recovery, idempotent integrations and durable retries.</li>
+            <li>Built AI agent skills that automate dependency updates across container images and Helm charts.</li>
+          </ul>
+          <div class="ci-row role__tags">
+            <span class="ci-tag ci-tag--sky">Go</span><span class="ci-tag">Kubernetes</span><span class="ci-tag">Kafka</span><span class="ci-tag">GitHub Actions</span>
+          </div>
+        </article>
+
+        <article class="ci-card role">
+          <div class="role__head">
+            <h3 class="ci-card__title">Member of Technical Staff → Senior MTS</h3>
+            <span class="role__when">May 2019 – Dec 2023</span>
+          </div>
+          <p class="role__org">VMware (via Bitnami)</p>
+          <ul>
+            <li>Designed and built the backend of an enterprise catalog customization service, integrated with VMware Marketplace and Cloud Services Platform.</li>
+            <li>Migrated the Tanzu Application Catalog backend from Rails to Java and Spring, created its public API and helped move it to an event-driven architecture on Kafka.</li>
+          </ul>
+          <div class="ci-row role__tags">
+            <span class="ci-tag ci-tag--sky">Java</span><span class="ci-tag">Spring</span><span class="ci-tag">Go</span><span class="ci-tag">REST · gRPC</span>
+          </div>
+        </article>
+
+        <article class="ci-card role">
+          <div class="role__head">
+            <h3 class="ci-card__title">Software Developer</h3>
+            <span class="role__when">Jun 2015 – May 2019</span>
+          </div>
+          <p class="role__org">Bitnami</p>
+          <ul>
+            <li>Built Rails services and Ruby automation for Bitnami.com, marketplace publishing and image pipelines.</li>
+            <li>Led the Azure Resource Manager migration and built image-usage reporting with AWS Athena.</li>
+          </ul>
+          <div class="ci-row role__tags">
+            <span class="ci-tag ci-tag--sky">Ruby</span><span class="ci-tag">Rails</span><span class="ci-tag">AWS</span><span class="ci-tag">Azure</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="ci-section section-tight skills" aria-labelledby="skills-title">
+      <div class="ci-section__head">
+        <p class="ci-eyebrow">Skills</p>
+        <h2 class="ci-h2" id="skills-title">What I work with.</h2>
+      </div>
+      <div class="ci-grid">
+        <div class="ci-card">
+          <h3 class="ci-card__title">Backend and distributed systems</h3>
+          <div class="ci-row"><span class="ci-tag ci-tag--sky">Go</span><span class="ci-tag">Java</span><span class="ci-tag">Ruby</span><span class="ci-tag">REST</span><span class="ci-tag">gRPC</span><span class="ci-tag">Kafka</span><span class="ci-tag">Idempotency</span></div>
+        </div>
+        <div class="ci-card">
+          <h3 class="ci-card__title">Cloud native and CI/CD</h3>
+          <div class="ci-row"><span class="ci-tag ci-tag--sky">Kubernetes</span><span class="ci-tag">Docker</span><span class="ci-tag">Helm</span><span class="ci-tag">Carvel</span><span class="ci-tag">AWS · GCP · Azure</span><span class="ci-tag">GitHub Actions</span><span class="ci-tag">Jenkins</span></div>
+        </div>
+        <div class="ci-card">
+          <h3 class="ci-card__title">AI and agents</h3>
+          <div class="ci-row"><span class="ci-tag ci-tag--sun">Agent skills</span><span class="ci-tag">LLM coding agents</span><span class="ci-tag">Context design</span><span class="ci-tag">Hugging Face</span></div>
+        </div>
+        <div class="ci-card">
+          <h3 class="ci-card__title">Observability</h3>
+          <div class="ci-row"><span class="ci-tag ci-tag--sky">Prometheus</span><span class="ci-tag">Grafana</span><span class="ci-tag">Logs and metrics</span><span class="ci-tag">Root-cause analysis</span></div>
+        </div>
+      </div>
+      <p class="ci-center ci-muted ci-small" style="margin-top: var(--space-8);">BSc in Software Engineering, University of Seville · Erasmus exchange at ZHAW, Zurich</p>
+    </section>
+
+    <section class="ci-section section-tight" aria-labelledby="links-title">
+      <div class="contact">
+        <h2 class="ci-h2" id="links-title">Let's keep in touch.</h2>
+        <p class="ci-lead ci-center">My code is on GitHub and my career is on LinkedIn.</p>
+        <div class="ci-row ci-hero__actions">
+          <a class="ci-btn ci-btn--primary" href="https://github.com/fjagugar" rel="me">Follow me on GitHub</a>
+          <a class="ci-btn ci-btn--ghost" href="https://www.linkedin.com/in/javier-aguadero" rel="me">Connect on LinkedIn <svg class="ci-chev" viewBox="0 0 8 12" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ci-footer">
+    <div class="ci-container ci-footer__inner">
+      <span>© <span id="year">2026</span> Javier Aguadero</span>
+      <nav class="ci-footer__links" aria-label="Profiles">
+        <a href="https://github.com/fjagugar" rel="me">GitHub</a>
+        <a href="https://www.linkedin.com/in/javier-aguadero" rel="me">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
