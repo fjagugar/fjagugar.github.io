@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Javier Aguadero · Ingeniero de software (Go, Kubernetes, plataforma)</title>
+  <meta name="description" content="Ingeniero de software que construye operadores de Kubernetes, CI/CD y plataformas para desarrolladores en Go, y herramientas para agentes de IA.">
+  <meta name="author" content="Javier Aguadero">
+  <link rel="alternate" hreflang="en" href="/">
+  <link rel="alternate" hreflang="es" href="/es/">
+  <link rel="icon" type="image/png" href="/img/favicon.png">
+  <script>
+    (function () {
+      var t = null; try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/cielo.css">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <header class="ci-header">
+    <div class="ci-container ci-header__inner">
+      <a class="ci-brand" href="/es/"><span class="ci-brand__dot" aria-hidden="true"></span>Javier Aguadero</a>
+      <div class="site-header__actions">
+        <nav class="ci-nav" aria-label="Principal">
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#proyectos">Proyectos</a>
+        </nav>
+        <a class="lang-switch" href="/" hreflang="en" lang="en" title="View in English">EN</a>
+        <button class="ci-theme-toggle" type="button" aria-label="Cambiar entre tema claro y oscuro">
+          <svg class="ci-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="ci-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="ci-container">
+    <section class="ci-hero">
+      <div class="ci-hero__portrait">
+        <span class="ci-avatar ci-avatar--halo portrait">
+          <img src="/img/portrait-336.jpg" srcset="/img/portrait-336.jpg 1x, /img/portrait-640.jpg 2x" width="168" height="168" alt="Retrato ilustrado de Javier Aguadero">
+        </span>
+      </div>
+      <p class="ci-eyebrow">Senior Software Engineer · Plataforma, Kubernetes y herramientas de IA</p>
+      <h1 class="ci-display">Sistemas que siguen funcionando <span class="ci-mark">bien</span>.</h1>
+      <p class="ci-lead hero-lead">Construyo el software que construye, prueba y publica otro software: operadores de Kubernetes, CI/CD y plataformas para desarrolladores en Go. Once años haciéndolo, desde el catálogo open source de Bitnami hasta plataformas enterprise.</p>
+      <div class="ci-row ci-hero__actions">
+        <a class="ci-btn ci-btn--primary" href="https://www.linkedin.com/in/javier-aguadero" rel="me">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a class="ci-btn ci-btn--secondary" href="https://github.com/fjagugar" rel="me">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          GitHub
+        </a>
+      </div>
+    </section>
+
+    <section class="ci-section section-tight about" id="sobre-mi" aria-labelledby="about-title">
+      <div class="ci-prose">
+        <h2 id="about-title">Sobre mí.</h2>
+        <p>Soy ingeniero de software en España y trabajo en remoto. Me importan las piezas que mantienen honesto un sistema distribuido: una reconciliación que se recupera sola, reintentos e idempotencia, contratos claros entre servicios y arreglos que siguen aguantando cuando el incidente ya ha pasado.</p>
+        <p>Me gusta llevar algo de prueba de concepto a herramienta en la que un equipo pueda confiar, y escribir los documentos de diseño que ayudan a un equipo remoto a decidir juntos. Últimamente me centro en cómo encajan los agentes de IA en el trabajo real de ingeniería: skills que enseñan al agente cómo funciona un código.</p>
+      </div>
+    </section>
+
+    <section class="ci-section section-tight" aria-labelledby="work-title">
+      <div class="ci-section__head">
+        <p class="ci-eyebrow">Qué hago</p>
+        <h2 class="ci-h2" id="work-title">Donde más aporto.</h2>
+      </div>
+      <div class="ci-grid work-grid">
+        <div class="ci-card">
+          <h3 class="ci-card__title">Operadores de Kubernetes</h3>
+          <p class="ci-card__excerpt">Controladores en Go que instalan, actualizan, recuperan y desinstalan software sin que nadie tenga que vigilarlos. Fiabilidad antes que ingenio.</p>
+        </div>
+        <div class="ci-card">
+          <h3 class="ci-card__title">Plataformas para desarrolladores y CI/CD</h3>
+          <p class="ci-card__excerpt">Pipelines y herramientas internas que construyen, prueban y publican software, para que los equipos publiquen más a menudo con menos esfuerzo.</p>
+        </div>
+        <div class="ci-card">
+          <h3 class="ci-card__title">Backends distribuidos</h3>
+          <p class="ci-card__excerpt">Servicios que se comunican por eventos y APIs con contratos claros, y que se recuperan bien después de un fallo.</p>
+        </div>
+        <div class="ci-card">
+          <h3 class="ci-card__title">Ingeniería asistida por IA</h3>
+          <p class="ci-card__excerpt">Skills, contexto del repositorio y tests como filtro para que los agentes de IA hagan trabajo de mantenimiento real, con una persona revisando el resultado.</p>
+        </div>
+      </div>
+      <p class="tech-line ci-muted">Go · Kubernetes · Helm · Kafka · GitHub Actions · Claude Code</p>
+    </section>
+
+    <section class="ci-section section-tight" id="proyectos" aria-labelledby="projects-title">
+      <div class="ci-section__head">
+        <p class="ci-eyebrow">Proyectos</p>
+        <h2 class="ci-h2" id="projects-title">Lo que construyo por mi cuenta.</h2>
+      </div>
+      <div class="projects">
+        <a class="ci-card project" href="https://github.com/fjagugar/instapaper-mcp">
+          <h3 class="ci-card__title">instapaper-mcp</h3>
+          <p class="ci-card__excerpt">Un servidor MCP open source que permite a asistentes de IA leer y organizar una biblioteca de Instapaper: listar artículos, guardar enlaces, etiquetarlos y sacar los subrayados. Pequeño a propósito, con pocas herramientas pensadas para cómo las usa un LLM y tratando el contenido de los artículos como entrada no fiable.</p>
+          <div class="ci-card__meta project__meta">
+            <span class="ci-row project__tags"><span class="ci-tag ci-tag--sky">Python</span><span class="ci-tag">MCP</span></span>
+            <span class="project__link">github.com/fjagugar/instapaper-mcp <svg class="ci-chev" viewBox="0 0 8 12" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="ci-section section-tight" aria-labelledby="contact-title">
+      <div class="contact">
+        <h2 class="ci-h2" id="contact-title">Hablamos.</h2>
+        <p class="ci-lead ci-center">Encantado de hablar de plataformas, Kubernetes o agentes de IA. LinkedIn es el mejor sitio para contactarme.</p>
+        <div class="ci-row ci-hero__actions">
+          <a class="ci-btn ci-btn--primary" href="https://www.linkedin.com/in/javier-aguadero" rel="me">Escríbeme en LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ci-footer">
+    <div class="ci-container ci-footer__inner">
+      <span>© <span id="year">2026</span> Javier Aguadero</span>
+      <nav class="ci-footer__links" aria-label="Perfiles">
+        <a href="https://github.com/fjagugar" rel="me">GitHub</a>
+        <a href="https://www.linkedin.com/in/javier-aguadero" rel="me">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

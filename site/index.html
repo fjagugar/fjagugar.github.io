@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Javier Aguadero · Software Engineer (Go, Kubernetes, Platform)</title>
+  <meta name="description" content="Software engineer building Kubernetes operators, CI/CD and developer platforms in Go, and tooling for AI coding agents.">
+  <meta name="author" content="Javier Aguadero">
+  <link rel="alternate" hreflang="en" href="/">
+  <link rel="alternate" hreflang="es" href="/es/">
+  <link rel="icon" type="image/png" href="/img/favicon.png">
+  <script>
+    (function () {
+      var t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      if (l === 'es') { location.replace('/es/'); return; }
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/cielo.css">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <header class="ci-header">
+    <div class="ci-container ci-header__inner">
+      <a class="ci-brand" href="/"><span class="ci-brand__dot" aria-hidden="true"></span>Javier Aguadero</a>
+      <div class="site-header__actions">
+        <nav class="ci-nav" aria-label="Main">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+        </nav>
+        <a class="lang-switch" href="/es/" hreflang="es" lang="es" title="Ver en español">ES</a>
+        <button class="ci-theme-toggle" type="button" aria-label="Switch light or dark theme">
+          <svg class="ci-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="ci-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="ci-container">
+    <section class="ci-hero">
+      <div class="ci-hero__portrait">
+        <span class="ci-avatar ci-avatar--halo portrait">
+          <img src="/img/portrait-336.jpg" srcset="/img/portrait-336.jpg 1x, /img/portrait-640.jpg 2x" width="168" height="168" alt="Illustrated portrait of Javier Aguadero">
+        </span>
+      </div>
+      <p class="ci-eyebrow">Senior Software Engineer · Platform, Kubernetes &amp; AI tooling</p>
+      <h1 class="ci-display">Systems that stay <span class="ci-mark">correct</span>.</h1>
+      <p class="ci-lead hero-lead">I build the software that builds, tests and ships other software: Kubernetes operators, CI/CD and developer platforms in Go. Eleven years of it, from the open source Bitnami catalog to enterprise platforms.</p>
+      <div class="ci-row ci-hero__actions">
+        <a class="ci-btn ci-btn--primary" href="https://www.linkedin.com/in/javier-aguadero" rel="me">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a class="ci-btn ci-btn--secondary" href="https://github.com/fjagugar" rel="me">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          GitHub
+        </a>
+      </div>
+    </section>
+
+    <section class="ci-section section-tight about" id="about" aria-labelledby="about-title">
+      <div class="ci-prose">
+        <h2 id="about-title">About me.</h2>
+        <p>I’m a software engineer in Spain, working remotely. I care about the parts that keep distributed systems honest: reconciliation that recovers on its own, retries and idempotency, clear contracts between services, and fixes that still hold after the incident is over.</p>
+        <p>I like taking something from a proof of concept to a tool a team can rely on, and writing the design docs that help a remote team decide together. Lately I’m focused on how AI coding agents fit into real engineering work: skills that teach an agent how a codebase works.</p>
+      </div>
+    </section>
+
+    <section class="ci-section section-tight" aria-labelledby="work-title">
+      <div class="ci-section__head">
+        <p class="ci-eyebrow">What I do</p>
+        <h2 class="ci-h2" id="work-title">Where I’m most useful.</h2>
+      </div>
+      <div class="ci-grid work-grid">
+        <div class="ci-card">
+          <h3 class="ci-card__title">Kubernetes operators</h3>
+          <p class="ci-card__excerpt">Controllers in Go that install, upgrade, recover and uninstall software without anyone watching. Reliability over cleverness.</p>
+        </div>
+        <div class="ci-card">
+          <h3 class="ci-card__title">Developer platforms and CI/CD</h3>
+          <p class="ci-card__excerpt">Pipelines and internal tools that build, test and publish software, so teams ship more often with less effort.</p>
+        </div>
+        <div class="ci-card">
+          <h3 class="ci-card__title">Distributed backends</h3>
+          <p class="ci-card__excerpt">Services that talk through events and APIs with clear contracts, and recover cleanly after a crash.</p>
+        </div>
+        <div class="ci-card">
+          <h3 class="ci-card__title">AI-assisted engineering</h3>
+          <p class="ci-card__excerpt">Agent skills, repository context and test gates that let coding agents do real maintenance work, with a person reviewing the result.</p>
+        </div>
+      </div>
+      <p class="tech-line ci-muted">Go · Kubernetes · Helm · Kafka · GitHub Actions · Claude Code</p>
+    </section>
+
+    <section class="ci-section section-tight" id="projects" aria-labelledby="projects-title">
+      <div class="ci-section__head">
+        <p class="ci-eyebrow">Projects</p>
+        <h2 class="ci-h2" id="projects-title">Things I build on my own.</h2>
+      </div>
+      <div class="projects">
+        <a class="ci-card project" href="https://github.com/fjagugar/instapaper-mcp">
+          <h3 class="ci-card__title">instapaper-mcp</h3>
+          <p class="ci-card__excerpt">An open source MCP server that lets AI assistants read and organise an Instapaper library: list articles, save links, tag them and pull highlights. Small on purpose, with a few tools designed around how LLMs use them and article content treated as untrusted input.</p>
+          <div class="ci-card__meta project__meta">
+            <span class="ci-row project__tags"><span class="ci-tag ci-tag--sky">Python</span><span class="ci-tag">MCP</span></span>
+            <span class="project__link">github.com/fjagugar/instapaper-mcp <svg class="ci-chev" viewBox="0 0 8 12" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 1.5 6.5 6 2 10.5"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="ci-section section-tight" aria-labelledby="contact-title">
+      <div class="contact">
+        <h2 class="ci-h2" id="contact-title">Let’s talk.</h2>
+        <p class="ci-lead ci-center">Happy to talk about platforms, Kubernetes or AI agents. LinkedIn is the best place to reach me.</p>
+        <div class="ci-row ci-hero__actions">
+          <a class="ci-btn ci-btn--primary" href="https://www.linkedin.com/in/javier-aguadero" rel="me">Message me on LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ci-footer">
+    <div class="ci-container ci-footer__inner">
+      <span>© <span id="year">2026</span> Javier Aguadero</span>
+      <nav class="ci-footer__links" aria-label="Profiles">
+        <a href="https://github.com/fjagugar" rel="me">GitHub</a>
+        <a href="https://www.linkedin.com/in/javier-aguadero" rel="me">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
